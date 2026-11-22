@@ -626,6 +626,8 @@ checkGhcDiag snippet expectedSubstrings = do
     ([ "-fno-code"
      , tmpFile
      , "-package"
+     , "polytropos-core"
+     , "-package"
      , "polytropos-plugin"
      , "-fplugin=Polytropos.Plugin"
      ] ++ extraFlags)
