@@ -1,5 +1,20 @@
 # Changelog for polytropos-plugin
 
+## 0.1.1.5 — 2026-11-22
+
+- Add GHC 10.1 AST and wired-in type compatibility in `Polytropos.Plugin.Compat`.
+- Implement `sourceStmtPlugin` and `sourceDeclsPlugin` interactive GHCi hooks in `Polytropos.Plugin.Source` with `interactiveOpenDeclsRef` state persistence across prompts.
+- Provide turnkey GHCi runner script `bin/polytropos-repl` with `--smoke-test` verification.
+- Preserve field order under `OpReplace` and fix source lookup under `OpRestrict` in `Polytropos.Plugin.MergeMorph`.
+- Unwrap type synonyms in `parseMergeOp` to support Skew Boolean row operators on type-aliased rows.
+- Use `walkRowWithTypes_maybe` in `solveRowEq` and `solveRowShow` for safe handling of unresolved row variables.
+- Enforce parenthesized lambda desugaring in `desugarRecordPat`.
+
+## 0.1.1.0 — 2026-11-18
+
+- Add `solveKnownMergeMorph` constraint solver in `Polytropos.Plugin` solving Skew Boolean row algebra at compile time.
+- Add `IsLabel` instance for `#field val` single-field record construction.
+
 ## 0.1.0.3 — 2026-11-03
 
 - Add `KnownRowMorph` constraint solver emitting literal `RowMorph` index arrays for static channel permutations.

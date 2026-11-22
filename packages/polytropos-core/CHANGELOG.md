@@ -1,5 +1,13 @@
 # Changelog for polytropos-core
 
+## 0.1.1.5 — 2026-11-22
+
+- Constrain record payload types in `injectVariant` and `injectVariantF` via `ConstructorPayload` and `ConstructorPayloadHKD` type families, eliminating ambiguous type variable errors at call sites.
+
+## 0.1.1.0 — 2026-11-18
+
+- Re-export MergeMorph Skew Boolean row operators and SOP combinators in front-door `Polytropos` module.
+
 ## 0.1.0.3 — 2026-11-03
 
 - Reified Row Morphisms (`RowMorph`): static permutation arrays and `KnownRowMorph` TcPlugin solver for compile-time peephole route fusion.
