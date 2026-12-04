@@ -78,7 +78,7 @@ test-suite polytropos-plugin-smoke
 
   ghc-options:
       -fplugin=Polytropos.Plugin
-      -dcore-lint
+      -- -dcore-lint
 
 benchmark polytropos-bench
   import:           warnings
